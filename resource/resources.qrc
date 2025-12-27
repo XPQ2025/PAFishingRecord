@@ -1,0 +1,36 @@
+<RCC>
+    <qresource prefix="/logo">
+        <file>icons/fish.png</file>
+    </qresource>
+    <qresource prefix="/cv_model">
+        <file>images/model/fishing_success.png</file>
+        <file>images/model/quality/标准.png</file>
+        <file>images/model/quality/非凡.png</file>
+        <file>images/model/quality/稀有.png</file>
+        <file>images/model/quality/史诗.png</file>
+        <file>images/model/quality/传奇.png</file>
+
+        <file>images/model/rod/树枝.png</file>
+        <file>images/model/rod/新竹.png</file>
+        <file>images/model/rod/金波.png</file>
+        <file>images/model/rod/山楂.png</file>
+        <file>images/model/rod/玉竹.png</file>
+        <file>images/model/rod/金潮.png</file>
+
+        <file>images/model/bait/蔓越莓.png</file>
+        <file>images/model/bait/蓝莓.png</file>
+        <file>images/model/bait/橡果.png</file>
+        <file>images/model/bait/蘑菇.png</file>
+        <file>images/model/bait/蜂巢蜜.png</file>
+    </qresource>
+    <qresource prefix="/quality">
+        <file>images/quality/标准.png</file>
+        <file>images/quality/非凡.png</file>
+        <file>images/quality/稀有.png</file>
+        <file>images/quality/史诗.png</file>
+        <file>images/quality/传奇.png</file>
+    </qresource>
+    <qresource prefix="/information">
+        <file>images/information/douyin_qr_code.jpg</file>
+    </qresource>
+</RCC>
